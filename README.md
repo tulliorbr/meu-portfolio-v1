@@ -1,4 +1,41 @@
-# Portfólio do Tullio
+<div align="center">
+
+# Tullio Rauber · Portfólio
+
+**Do clique ao banco de dados, eu construo o caminho inteiro.**
+
+[![Site](https://img.shields.io/badge/tulliorauber.com-e3a857?style=for-the-badge&logo=googlechrome&logoColor=0d0b14)](https://tulliorauber.com)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/tulliorbr/tulliorbr.github.io/site.yml?branch=main&style=for-the-badge&label=deploy)](https://github.com/tulliorbr/tulliorbr.github.io/actions/workflows/site.yml)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+<a href="https://tulliorauber.com"><img src="docs/hero.webp" alt="Página inicial: a frase de impacto e o Froid, um Shih Tzu 3D" width="800" /></a>
+
+</div>
+
+Portfólio pessoal sem framework: TypeScript puro, three.js e muito cuidado com os detalhes. Os dados de carreira vêm do LinkedIn sozinhos, toda semana, e o currículo em PDF é gerado a cada deploy.
+
+*Personal portfolio with no framework: plain TypeScript and three.js. Career data syncs from LinkedIn every week, and the PDF resume is rebuilt on every deploy. Available in English at [tulliorauber.com/?lang=en](https://tulliorauber.com/?lang=en).*
+
+### Destaques
+
+* 🐶 **Froid em 3D:** um Shih Tzu feito em three.js que segue o mouse, pisca, abana o rabo, dorme e dá *zoomies*.
+* 🧠 **Tecnologias como rede neural:** cada ferramenta é um neurônio; passe o mouse para disparar sinapses.
+* 🔄 **LinkedIn sincronizado:** trajetória, formação e certificações atualizadas por um workflow semanal, com validação (zod) e trava contra leituras quebradas.
+* 📄 **Currículo em PDF (PT e EN)** gerado no build, com resumos escritos pelo Claude a partir do LinkedIn.
+* 🌐 **Português e inglês** em tudo, 6 temas de cores, CSP restritiva e analytics só com consentimento (LGPD).
+* ✅ **350+ testes** com Vitest, typecheck e knip em cada pull request.
+
+<div align="center">
+  <img src="docs/rede-neural.webp" alt="Seção de tecnologias: uma rede neural interativa" width="800" />
+</div>
+
+## Como funciona
 
 Site estático (Vite + TypeScript + three.js) com:
 
