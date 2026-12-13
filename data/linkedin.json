@@ -1,7 +1,7 @@
 {
   "name": "Tullio Rauber",
-  "headline": "TypeScript • React • Node.js • React Native • Python • C# •Javascript",
-  "about": "Hello! I'm a hard-working full stack developer with extensive experience in web development. My solid technical skills in HTML, CSS and JavaScript (React and React Native), Typescript allow me to create attractive and responsive designs for a variety of projects, meeting the needs of end users.\n\nI'm committed to learning and improving my skills, and I'm always looking for opportunities to expand my knowledge, both in new technologies and development best practices. Since I started working at Tech in October 2021, I have consistently performed and received promotions and recognition due to my hard work and dedication to the company.\n\nI am excited to be part of a dynamic and collaborative development team, and look forward to continuing to grow and excel as a talented professional in my field. Please feel free to contact me if you would like to know more about my web development skills and experience.",
+  "headline": "Engenheiro de Software • TS/JS • React • VUE • Node • Python • C# • PHP • React Native",
+  "about": "I hold a Bachelor's degree in Software Engineering and work in Full Stack development, with experience in software architecture, digital product development, and systems integration.Throughout my career, I have contributed to the development of products across different industries, ranging from e-commerce platforms and financial systems to enterprise applications and microservices. I have also led product improvement initiatives and development teams, consistently focusing on building scalable, efficient, and sustainable solutions.Key Areas of Expertise:- Software Architecture and Engineering.- Full Stack Development, with stronger experience in Front-end.- Digital Product Development and Evolution.- API, Systems, and Services Integration.- Application and Microservices Development.- Process Automation and Data Processing.- Leveraging AI to enhance software development and productivity.Core Technology Stack: React, Vue.js, TypeScript, JavaScript, C#, .NET, Node.js, PHP, Python, SQL, and cloud technologies, particularly Microsoft Azure.I believe software engineering goes far beyond writing code. It involves understanding problems, evaluating different scenarios, making sound technical decisions, and transforming real-world needs into well-structured solutions.My goal is to continue growing as a Software Engineer, contributing not only to implementation but also to the architectural and strategic decisions that drive product quality and continuous evolution.",
   "location": "Santa Cruz do Sul, Rio Grande do Sul, Brazil",
   "linkedinUrl": "https://www.linkedin.com/in/tulliorrauber/",
   "photo": {
@@ -10,7 +10,7 @@
   },
   "experience": [
     {
-      "title": "Desenvolvedor Full Stack Pleno",
+      "title": "Mid-Level Full-Stack Developer",
       "company": "Data4Company",
       "companyUrl": "https://www.linkedin.com/company/data-4-company/",
       "location": "Santa Cruz do Sul, Rio Grande do Sul, Brazil",
@@ -25,7 +25,7 @@
       "skills": []
     },
     {
-      "title": "Desenvolvedor Front-End Pleno",
+      "title": "Mid-Level Front-end Developer",
       "company": "IMPLY",
       "companyUrl": "https://www.linkedin.com/company/implytecnologia/",
       "location": "Santa Cruz do Sul, Rio Grande do Sul, Brazil",
@@ -39,11 +39,11 @@
         "month": 9
       },
       "current": false,
-      "description": "Atuo ativamente na criação, manutenção e evolução de sistemas para venda de ingressos através do e-commerce Eleventickets (eleventickets.com). Sou responsável pelo desenvolvimento de novas funcionalidades e pela sustentação do portal administrativo, além de contribuir para outros produtos que compõem o ecossistema de venda de ingressos para eventos de todos os tipos em todo o país.\n\nPrincipais realizações:\nReescrita completa do e-commerce: Liderando a equipe de front-end, reestruturei e reescrevi do zero o e-commerce da empresa, resultando em uma plataforma mais robusta, escalável e eficiente. O novo front-end já foi testado e gerou mais de R$ 3 milhões em faturamento.\n\nRedução de custos: Eliminei a necessidade de contratação de terceirizados para integrações de analytics e pixels, implementando soluções internas que otimizaram processos e reduziram gastos operacionais.\n\nTecnologias e ferramentas utilizadas:\nFront-end: Vue2, Vue3, Pinia, Nuxt.js, Vuetify, Vuex, React.js, JavaScript Vanilla, CSS\nFerramentas: Bitbucket, i18n, Gulp\nIntegrações: GA4 (Google Analytics 4), Pixel (Meta), Protect Group",
+      "description": "I actively contribute to the development, maintenance, and continuous improvement of ticketing systems through Eleventickets' e-commerce platform (eleventickets.com). I am responsible for developing new features and maintaining the administrative portal, while also contributing to other products within the company's ticketing ecosystem, which serves events of all types across Brazil.\n\nKey Achievements:\n\nComplete E-commerce Rebuild: Led the front-end team in a complete restructuring and ground-up rewrite of the company's e-commerce platform, resulting in a more robust, scalable, and efficient solution. The new front-end has already been tested, generating over BRL 3 million in revenue.\n\nCost Reduction: Eliminated the need for external contractors for analytics and tracking pixel integrations by developing in-house solutions, streamlining processes and reducing operational costs.\n\nTechnologies and tools used:\n- Front-end: Vue 2, Vue 3, Pinia, Nuxt.js, Vuetify, Vuex, React.js, Vanilla JavaScript, CSS.\n- Tools: Bitbucket, i18n, Gulp.\n- Integrations: GA4 (Google Analytics 4), Meta Pixel, Protect Group.",
       "skills": []
     },
     {
-      "title": "Desenvolvedor Full-Stack Pleno",
+      "title": "Mid-Level Full-Stack Developer",
       "company": "AWRIGHT",
       "companyUrl": "https://www.linkedin.com/company/awright/",
       "location": "Santa Cruz do Sul, Rio Grande do Sul, Brazil",
@@ -57,7 +57,7 @@
         "month": 11
       },
       "current": false,
-      "description": "Atuação de ponta a ponta no desenvolvimento de produtos sob demanda, criando sites e sistemas personalizados para clientes externos. Utilizo TypeScript para a criação de interfaces no front-end e C# para o desenvolvimento de APIs RESTful no back-end, garantindo soluções robustas e escaláveis.\n\nPrincipais realizações:\nMVP de gerenciador de mega projetos: Lideramos a construção do MVP de um sistema de gerenciamento de mega projetos para a CMPC, uma empresa líder no setor de celulose. Em apenas 3 meses, entregamos uma solução completa que incluía:\n• Gerenciamento de usuários por cargo.\n• Controle de contas a pagar e receber.\n• Gerenciamento de KPIs (Key Performance Indicators).\n• Conformidade com as diretrizes da ISO 50001.\n\nTecnologias e ferramentas utilizadas:\nFront-end: TypeScript, React, Hooks, Context API, Tailwind\nBack-end: C#, ASP.NET Core, SQL Server\nMetodologias: Trabalho em equipe ágil (Scrum/Kanban)\nFerramentas: Azure DevOps, Docker\nIntegrações: Plataformas Microsoft (Microsoft 365, Teams)",
+      "description": "I was involved in the end-to-end development of custom software products, building websites and tailored systems for external clients. I used TypeScript to develop front-end interfaces and C# to build RESTful APIs on the back-end, delivering robust and scalable solutions.\n\nKey Achievement:\n\nMega-Project Management System MVP: Led the development of an MVP for a mega-project management system for CMPC, a leading company in the pulp and paper industry. In just three months, we delivered a comprehensive solution featuring:\n- Role-based user management.\n- Accounts payable and receivable management.\n- KPI (Key Performance Indicator) management.\n- Compliance with ISO 50001 guidelines.\nTechnologies and tools used:\n- Front-end: TypeScript, React, Hooks, Context API, Tailwind CSS.\n- Back-end: C#, ASP.NET Core, SQL Server.\n- Methodologies: Agile teamwork (Scrum/Kanban).\n- Tools: Azure DevOps, Docker.\n- Integrations: Microsoft platforms (Microsoft 365, Teams).",
       "skills": []
     },
     {
@@ -75,7 +75,7 @@
         "month": 8
       },
       "current": false,
-      "description": "Active participation in the production and correction of an MVP-phase ERP using React.js library and TypeScript language, carrying out the use of the following stacks:\n• Agile teamwork (Scrum/Kanban)\n• API consumption and integration\n• Jira\n• Figma\n• Component-based architecture\n• Redux\n• Gitlab/Github\n• React-Hooks\n• Clean-code\n• Docker\n• NextJS\n• Tailwind\n• Radix",
+      "description": "I actively contributed to the development and refinement of an ERP system in its MVP stage, using React.js and TypeScript as the primary technologies. My responsibilities included building modern, efficient user interfaces, integrating APIs, and applying software development best practices.\n\nKey Achievement:\n\nFinancial Management Platform MVP: Contributed to the development of an innovative financial management platform designed to simplify and optimize financial processes for businesses. The project involved:\n- Integration with payment processing and financial management APIs.\n- Development of intuitive and responsive user interfaces.\n- Implementation of features such as bank reconciliation, payment collection management, and cash flow management.\n- Application of UX/UI best practices to deliver an exceptional user experience.\nTechnologies and tools used:\n- Front-end: React.js, TypeScript, Styled Components, Tailwind CSS, Radix UI, Next.js.\n- State management: Redux, React Hooks.\n- Methodologies: Agile teamwork (Scrum/Kanban).\n- Tools: Jira, Figma, GitLab/GitHub, Docker.\n- Best practices: Clean Code, component-based architecture.",
       "skills": []
     },
     {
@@ -93,7 +93,7 @@
         "month": 7
       },
       "current": false,
-      "description": "Provided technical support via chat, performing remote access to troubleshoot client system and infrastructure configurations. Additionally, installed ERP and Radius on clients' servers, requiring the use of the following stacks:\n• Linux server (Ubuntu)\n• Radius\n• Concentrators (Mikrotik, Huawei, Juniper, Cisco)\n• SSH\n• HTTP/HTTPS\n• DNS\n• SSL certificate\n• Jenkinks\n• PostgresSQL\n• Java\n• Curl\n• Apache Tomcat\n• Virtualizers (Proxmox / VMWare)",
+      "description": "I provided advanced technical support through chat and remote access, troubleshooting issues, configuring systems and infrastructure, and installing and configuring ERP systems and RADIUS servers for clients. My work focused on ensuring system stability and reliability while delivering a positive user experience.\n\nKey Achievement:\n\nOutstanding Customer Support Recognition: In April 2023, I received recognition from the company for handling a high volume of support requests while maintaining excellent service quality and efficiency.\n\nTechnologies and tools used:\n- Operating systems: Linux Server (Ubuntu).\n- Networking tools: RADIUS, network access concentrators (MikroTik, Huawei, Juniper, Cisco), SSH, HTTP/HTTPS, DNS, SSL certificates.\n- Database: PostgreSQL.\n- Virtualization: Proxmox, VMware.\n- Automation and deployment: Jenkins.\n- Development and servers: Java, Apache Tomcat, cURL.",
       "skills": []
     }
   ],
@@ -235,5 +235,5 @@
     "JavaScript",
     "Desenvolvimento web"
   ],
-  "syncedAt": "2026-12-09T20:49:41.416Z"
+  "syncedAt": "2026-12-13T23:25:07.001Z"
 }
