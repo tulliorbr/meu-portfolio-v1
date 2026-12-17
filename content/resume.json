@@ -42,22 +42,22 @@
       "bullets": [
         {
           "text": {
-            "pt": "Desenvolvo ETL e microsserviços em C# .NET 9, Python e PHP que processam {{TODO: volume, ex. X mil registros por mês}} de dados financeiros de BPOs.",
-            "en": "Build ETL and microservices in C# .NET 9, Python and PHP that process {{TODO: volume, e.g. X thousand records per month}} of financial data for BPO firms."
+            "pt": "Desenvolvi ETL e microsserviços em C# .NET 9, Python e PHP que processam {{TODO: volume, ex. X mil registros por mês}} de dados financeiros de BPOs.",
+            "en": "Built ETL and microservices in C# .NET 9, Python and PHP that process {{TODO: volume, e.g. X thousand records per month}} of financial data for BPO firms."
           },
           "fallback": {
-            "pt": "Desenvolvo ETL e microsserviços em C# .NET 9, Python e PHP para dados financeiros de BPOs.",
-            "en": "Build ETL and microservices in C# .NET 9, Python and PHP for financial data of BPO firms."
+            "pt": "Desenvolvi ETL e microsserviços em C# .NET 9, Python e PHP para dados financeiros de BPOs.",
+            "en": "Built ETL and microservices in C# .NET 9, Python and PHP for financial data of BPO firms."
           }
         },
         {
           "text": {
-            "pt": "Sustento {{TODO: nº de microsserviços}} microsserviços críticos com filas Redis, Azure SQL e Azure Storage, com deploy contínuo na Azure.",
-            "en": "Maintain {{TODO: number of microservices}} critical microservices with Redis queues, Azure SQL and Azure Storage, with continuous deployment on Azure."
+            "pt": "Sustentei {{TODO: nº de microsserviços}} microsserviços críticos com filas Redis, Azure SQL e Azure Storage, com deploy contínuo na Azure.",
+            "en": "Maintained {{TODO: number of microservices}} critical microservices with Redis queues, Azure SQL and Azure Storage, with continuous deployment on Azure."
           },
           "fallback": {
-            "pt": "Sustento microsserviços críticos com filas Redis, Azure SQL e Azure Storage, com deploy contínuo.",
-            "en": "Maintain critical microservices with Redis queues, Azure SQL, Azure Storage and CI/CD."
+            "pt": "Sustentei microsserviços críticos com filas Redis, Azure SQL e Azure Storage, com deploy contínuo.",
+            "en": "Maintained critical microservices with Redis queues, Azure SQL, Azure Storage and CI/CD."
           }
         },
         {

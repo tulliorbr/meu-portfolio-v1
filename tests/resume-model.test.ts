@@ -17,6 +17,12 @@ function build(o: { lang?: Lang; config?: RawResumeConfig; profile?: Profile; sh
   const profile = o.profile ?? translateProfile(loadProfile(), raw.pairs, lang)
   return buildResume({ profile, config: o.config ?? config, summaries: localizeContent(raw, lang).summaries, lang, now: NOW })
 }
+// Fixa o primeiro cargo como atual: o teste do "atual"/"present" não pode depender do LinkedIn de hoje.
+function withCurrentFirstRole(lang: Lang): Profile {
+  const p = translateProfile(loadProfile(), raw.pairs, lang)
+  const [first, ...rest] = p.experience
+  return first ? { ...p, experience: [{ ...first, end: null, current: true }, ...rest] } : p
+}
 const section = (m: ResumeModel, id: string) => m.sections.find((s) => s.id === id)
 const clone = (): RawResumeConfig => structuredClone(config)
 
@@ -121,7 +127,9 @@ describe('buildResume', () => {
     const [d4c, imply, , mkDev, mkSupport] = exp.roles
     expect(d4c!.title).toBe('Desenvolvedor Full Stack Pleno')
     expect(d4c!.company).toBe('Data4Company')
-    expect(d4c!.period).toBe('set/2025 – atual')
+    expect(d4c!.period).toMatch(/^set\/2025 – /)
+    const cur = section(build({ profile: withCurrentFirstRole('pt') }), 'experience')
+    expect(cur?.kind === 'roles' && cur.roles[0]!.period).toBe('set/2025 – atual')
     expect(imply!.period).toBe('nov/2023 – set/2025')
     expect(imply!.bullets.length).toBeGreaterThanOrEqual(2)
     expect(imply!.bullets.length).toBeLessThanOrEqual(4)
@@ -278,7 +286,7 @@ describe('buildResume', () => {
 
   it('has an English version with English dates', () => {
     const en = build({ lang: 'en' })
-    const exp = section(en, 'experience')
+    const exp = section(build({ lang: 'en', profile: withCurrentFirstRole('en') }), 'experience')
     if (exp?.kind !== 'roles') throw new Error('sem experiência')
     expect(exp.roles[0]!.period).toBe('Sep 2025 – present')
     expect(modelText(en)).toContain('Open to remote/hybrid')
