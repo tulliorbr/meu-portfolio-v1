@@ -45,6 +45,11 @@ export function localImage(path: string, alt: string, attrs: Attrs = {}): HTMLIm
   return img
 }
 
+/** Text with LinkedIn's **bold** as <strong>. Every piece stays a text node. */
+function inline(text: string): (Node | string)[] {
+  return text.split(/\*\*(.+?)\*\*/).map((part, i) => (i % 2 ? h('strong', {}, part) : part)).filter((p) => p !== '')
+}
+
 /** Turns multi line text into paragraphs and bullet lists. */
 export function richText(text: string, className: string): HTMLElement {
   const wrap = h('div', { class: className })
@@ -53,11 +58,11 @@ export function richText(text: string, className: string): HTMLElement {
     const bullet = /^\s*[•*·▪●-]\s+(.*)$/.exec(line)
     if (bullet) {
       list ??= wrap.appendChild(h('ul'))
-      list.append(h('li', {}, bullet[1]))
+      list.append(h('li', {}, inline(bullet[1]!)))
       continue
     }
     list = null
-    if (line.trim()) wrap.append(h('p', {}, line))
+    if (line.trim()) wrap.append(h('p', {}, inline(line)))
   }
   return wrap
 }
