@@ -8,6 +8,7 @@ import { loadProfile } from './lib/profile'
 import { detectLang, type Lang } from './lib/i18n'
 import { formatSyncMonth } from './lib/dates'
 import { translateProfile } from './lib/translate'
+import { loadResumeConfig, resumeLanguages } from './lib/resume/config'
 import { UI, type UIStrings } from './i18n/ui'
 import { h } from './ui/dom'
 import { recolorCertifications, recolorTechList, renderAbout, renderEducation, renderExperience, renderProjects, renderResume, renderTechList } from './ui/sections'
@@ -29,6 +30,7 @@ import { mountConsent } from './ui/consent'
 import { mountLightbox } from './ui/lightbox'
 
 const baseProfile = loadProfile()
+const resumeConfig = loadResumeConfig()
 const raw = loadRawContent()
 const petName = raw.site.pet.name
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -110,7 +112,10 @@ function render() {
   cleanups = []
   t = UI[lang]
   const { site, technologies, projects } = localizeContent(raw, lang)
-  const profile = translateProfile(baseProfile, raw.pairs, lang)
+  const translated = translateProfile(baseProfile, raw.pairs, lang)
+  // Languages come from content/resume.json, the same list as the PDF; LinkedIn only fills in when it is empty.
+  const languages = resumeLanguages(resumeConfig, lang)
+  const profile = languages.length ? { ...translated, languages } : translated
   const firstName = profile.name.split(' ')[0] ?? profile.name
 
   document.documentElement.lang = t.htmlLang

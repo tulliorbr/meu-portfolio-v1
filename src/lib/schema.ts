@@ -3,9 +3,9 @@ import { hasDash } from './text'
 import { safeHttpsUrl } from './url'
 
 const text = (max: number) => z.string().max(max)
-const noDash = (max: number) =>
+export const noDash = (max: number) =>
   z.string().max(max).refine((s) => !hasDash(s), { message: 'Não use travessões no conteúdo' })
-const httpsUrl = z.string().refine((u) => safeHttpsUrl(u) !== null, { message: 'URL precisa ser https válida' })
+export const httpsUrl = z.string().refine((u) => safeHttpsUrl(u) !== null, { message: 'URL precisa ser https válida' })
 const slug = z.string().regex(/^[a-z0-9][a-z0-9.+#]*(?:-[a-z0-9.+#]+)*$/, 'id inválido').max(40)
 
 const YearMonthSchema = z.object({
@@ -54,7 +54,7 @@ export const ProfileSchema = z.object({
 })
 
 // Manual copy can be one string for every language or { pt, en }.
-const loc = (max: number) => z.union([noDash(max), z.object({ pt: noDash(max), en: noDash(max) })])
+export const loc = (max: number) => z.union([noDash(max), z.object({ pt: noDash(max), en: noDash(max) })])
 
 const PetSchema = z.object({
   name: noDash(30),
