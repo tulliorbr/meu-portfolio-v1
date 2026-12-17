@@ -11,8 +11,8 @@
       "company": "Data4Company",
       "start": "2025-09",
       "summary": {
-        "pt": "Desenvolvo e mantenho sistemas e microsserviços de ETL para dados financeiros de BPOs, garantindo integridade, automação e eficiência no tratamento de grandes volumes e evoluindo a arquitetura de integração. React, C# .NET 9, Python, PHP, Redis e Azure.",
-        "en": "I build and maintain ETL systems and microservices for financial data at BPO firms, ensuring integrity, automation and efficiency when handling large volumes while evolving the integration architecture. React, C# .NET 9, Python, PHP, Redis and Azure."
+        "pt": "Desenvolvi e mantive sistemas e microsserviços de ETL para dados financeiros de BPOs, garantindo integridade, automação e eficiência no tratamento de grandes volumes e evoluindo a arquitetura de integração. React, C# .NET 9, Python, PHP, Redis e Azure.",
+        "en": "I built and maintained ETL systems and microservices for financial data at BPO firms, ensuring integrity, automation and efficiency when handling large volumes while evolving the integration architecture. React, C# .NET 9, Python, PHP, Redis and Azure."
       },
       "source": "4c5b721e2e91"
     },

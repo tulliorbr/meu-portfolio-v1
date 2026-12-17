@@ -57,8 +57,8 @@
       "en": "Computer Support Analyst"
     },
     {
-      "pt": "Atuo no desenvolvimento de soluções focadas em ETL de dados financeiros para BPOs financeiros, garantindo a integridade, automação e eficiência dos processos de tratamento de grandes volumes de dados. Trabalho no desenvolvimento e sustentação de sistemas e microserviços que suportam operações críticas, contribuindo para a evolução da arquitetura e melhoria contínua das rotinas de integração e processamento de informações.\n\nTecnologias e ferramentas utilizadas:\nLinguagens e frameworks: React.js, C# dotnet 9, Python, PHP (microserviços)\nInfraestrutura e dados: Redis (filas), Azure SQL Database, Azure Storage e demais serviços Azure\nOutros: Ferramentas e recursos da Azure para monitoramento, integração e deploy contínuo",
-      "en": "I build solutions focused on ETL of financial data for financial BPOs, ensuring integrity, automation and efficiency in processes that handle large volumes of data. I develop and maintain systems and microservices that support critical operations, contributing to the evolution of the architecture and to the continuous improvement of integration and data processing routines.\n\nTechnologies and tools:\nLanguages and frameworks: React.js, C# dotnet 9, Python, PHP (microservices)\nInfrastructure and data: Redis (queues), Azure SQL Database, Azure Storage and other Azure services\nOther: Azure tools and resources for monitoring, integration and continuous deployment"
+      "pt": "Atuei no desenvolvimento de soluções focadas em ETL de dados financeiros para BPOs financeiros, garantindo a integridade, automação e eficiência dos processos de tratamento de grandes volumes de dados. Trabalhei no desenvolvimento e sustentação de sistemas e microserviços que suportam operações críticas, contribuindo para a evolução da arquitetura e melhoria contínua das rotinas de integração e processamento de informações.\n\nTecnologias e ferramentas utilizadas:\nLinguagens e frameworks: React.js, C# dotnet 9, Python, PHP (microserviços)\nInfraestrutura e dados: Redis (filas), Azure SQL Database, Azure Storage e demais serviços Azure\nOutros: Ferramentas e recursos da Azure para monitoramento, integração e deploy contínuo",
+      "en": "I built solutions focused on ETL of financial data for financial BPOs, ensuring integrity, automation and efficiency in processes that handle large volumes of data. I developed and maintained systems and microservices that supported critical operations, contributing to the evolution of the architecture and to the continuous improvement of integration and data processing routines.\n\nTechnologies and tools:\nLanguages and frameworks: React.js, C# dotnet 9, Python, PHP (microservices)\nInfrastructure and data: Redis (queues), Azure SQL Database, Azure Storage and other Azure services\nOther: Azure tools and resources for monitoring, integration and continuous deployment"
     },
     {
       "pt": "Bacharelado em Engenharia",
@@ -111,6 +111,14 @@
     {
       "pt": "Desenvolvimento web",
       "en": "Web development"
+    },
+    {
+      "pt": "Otimização para mecanismos de busca (SEO)",
+      "en": "Search engine optimization (SEO)"
+    },
+    {
+      "pt": "Design de layout",
+      "en": "Layout design"
     }
   ],
   "keep": [
@@ -138,6 +146,9 @@
     "Apache Tomcat",
     "HTTP (Hypertext Transfer Protocol)",
     "HTTPS",
-    "JavaScript"
+    "JavaScript",
+    "Three.js",
+    "Google Cloud Platform (GCP)",
+    "Docker"
   ]
 }
