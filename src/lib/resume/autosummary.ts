@@ -62,6 +62,9 @@ export function planSummaries(profile: Profile, file: SummaryFile, opts: { all?:
       if (s.locked || !s.source) summaries.push(s)
       continue
     }
+    // One summary per role: the locked one if there is one, else the first (the one the site shows).
+    const pick = file.summaries.find((x) => x.locked && isSummaryOf(x, role)) ?? file.summaries.find((x) => isSummaryOf(x, role))
+    if (s !== pick) continue
     summaries.push(!s.locked && !s.source ? { ...s, source: experienceSource(role) } : s)
   }
 

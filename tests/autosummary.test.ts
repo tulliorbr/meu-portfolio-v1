@@ -84,6 +84,18 @@ describe('source fingerprints', () => {
 })
 
 describe('planSummaries', () => {
+  it('keeps one summary per role: the first one, or the locked one', () => {
+    const old = { company: 'Data4Company', start: '2025-09', summary: pair('Resumo antigo.'), source: 'aaaaaaaaaaaa' }
+    const dup = planSummaries(profile([current, older]), fileWith({ summaries: [...fileWith().summaries, old] }))
+    expect(dup.file.summaries.filter((x) => x.company === 'Data4Company')).toHaveLength(1)
+    expect(dup.file.summaries[0]!.summary.pt).toBe('Resumo D4C.')
+    expect(dup.request).toBeNull()
+
+    const locked = { ...old, locked: true }
+    const keep = planSummaries(profile([current, older]), fileWith({ summaries: [...fileWith().summaries, locked] }))
+    expect(keep.file.summaries.filter((x) => x.company === 'Data4Company')).toEqual([locked])
+  })
+
   it('asks for nothing when every summary matches LinkedIn', () => {
     const plan = planSummaries(profile([current, older]), fileWith())
     expect(plan.request).toBeNull()
