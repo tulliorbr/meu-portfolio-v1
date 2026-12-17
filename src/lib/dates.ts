@@ -84,3 +84,33 @@ export function formatSyncMonth(iso: string | null | undefined): string | null {
   const get = (type: string) => parts.find((p) => p.type === type)?.value
   return `${get('month')}/${get('year')}`
 }
+
+const RESUME_NOW: Record<Lang, string> = { pt: 'atual', en: 'present' }
+
+/** Resume style month: "ago/2022" in Portuguese, "Aug 2022" in English. */
+export function formatResumeMonth(d: YearMonth, lang: Lang): string {
+  if (!d.month) return String(d.year)
+  return lang === 'pt' ? `${NAMES.pt[d.month - 1]}/${d.year}` : `${NAMES.en[d.month - 1]} ${d.year}`
+}
+
+/** "set/2025 \u2013 atual", "jul/2022 \u2013 ago/2023": one format for every date range of the resume. */
+export function formatResumeRange(start: YearMonth | null, end: YearMonth | null, current: boolean, lang: Lang): string {
+  const a = start ? formatResumeMonth(start, lang) : ''
+  const b = current ? RESUME_NOW[lang] : end ? formatResumeMonth(end, lang) : ''
+  if (!a || !b) return a || b
+  return a === b ? a : `${a} \u2013 ${b}`
+}
+
+/** Whole years from a "YYYY-MM" month to now. */
+export function yearsSince(start: string, now: Date): number {
+  const [y, m] = start.split('-').map(Number) as [number, number]
+  const months = (now.getUTCFullYear() - y) * 12 + (now.getUTCMonth() + 1 - m)
+  return Math.max(0, Math.floor(months / 12))
+}
+
+/** True when the month is already over at `now`. A year without month ends in December. */
+export function isPast(d: YearMonth, now: Date): boolean {
+  const y = now.getUTCFullYear()
+  const m = now.getUTCMonth() + 1
+  return d.year < y || (d.year === y && (d.month ?? 12) < m)
+}

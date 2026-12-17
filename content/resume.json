@@ -1,0 +1,359 @@
+{
+  "headline": {
+    "pt": "Engenheiro de Software Full Stack | React · .NET · TypeScript · Azure",
+    "en": "Full Stack Software Engineer | React · .NET · TypeScript · Azure"
+  },
+  "showPhoto": true,
+  "careerStart": "2022-07",
+  "contact": {
+    "location": "Santa Cruz do Sul/RS",
+    "phone": "{{TODO: telefone/WhatsApp com DDD, ex. +55 51 99999-9999}}",
+    "email": "raubert@outlook.com",
+    "linkedin": "https://www.linkedin.com/in/tulliorrauber/",
+    "github": "https://github.com/tulliorbr",
+    "portfolio": "https://tulliorauber.com",
+    "availability": {
+      "pt": "Aberto a remoto/híbrido",
+      "en": "Open to remote/hybrid"
+    }
+  },
+  "summary": {
+    "pt": "Engenheiro de Software Full Stack com ~{years} anos de experiência em React, .NET e TypeScript, construindo produtos para e-commerce, finanças e dados. Liderei a reescrita de um e-commerce que já gerou mais de R$ 3 milhões. Busco posições Full Stack Pleno/Sênior.",
+    "en": "Full Stack Software Engineer with ~{years} years of experience in React, .NET and TypeScript, building products for e-commerce, finance and data. Led the rewrite of an e-commerce platform that has generated over R$ 3 million. Looking for Mid-level/Senior Full Stack roles."
+  },
+  "keywords": [
+    "Engenheiro de Software",
+    "Full Stack",
+    "React",
+    "TypeScript",
+    ".NET",
+    "C#",
+    "Node.js",
+    "Azure",
+    "Vue",
+    "Next.js",
+    "LLMs",
+    "MCP"
+  ],
+  "experience": [
+    {
+      "company": "Data4Company",
+      "start": "2025-09",
+      "bullets": [
+        {
+          "text": {
+            "pt": "Desenvolvo ETL e microsserviços em C# .NET 9, Python e PHP que processam {{TODO: volume, ex. X mil registros por mês}} de dados financeiros de BPOs.",
+            "en": "Build ETL and microservices in C# .NET 9, Python and PHP that process {{TODO: volume, e.g. X thousand records per month}} of financial data for BPO firms."
+          },
+          "fallback": {
+            "pt": "Desenvolvo ETL e microsserviços em C# .NET 9, Python e PHP para dados financeiros de BPOs.",
+            "en": "Build ETL and microservices in C# .NET 9, Python and PHP for financial data of BPO firms."
+          }
+        },
+        {
+          "text": {
+            "pt": "Sustento {{TODO: nº de microsserviços}} microsserviços críticos com filas Redis, Azure SQL e Azure Storage, com deploy contínuo na Azure.",
+            "en": "Maintain {{TODO: number of microservices}} critical microservices with Redis queues, Azure SQL and Azure Storage, with continuous deployment on Azure."
+          },
+          "fallback": {
+            "pt": "Sustento microsserviços críticos com filas Redis, Azure SQL e Azure Storage, com deploy contínuo.",
+            "en": "Maintain critical microservices with Redis queues, Azure SQL, Azure Storage and CI/CD."
+          }
+        },
+        {
+          "text": {
+            "pt": "Automatizei rotinas de integração de dados, reduzindo {{TODO: ganho de tempo, ex. de X horas para Y minutos por fechamento}}.",
+            "en": "Automated data integration routines, cutting {{TODO: time saved, e.g. from X hours to Y minutes per close}}."
+          }
+        }
+      ],
+      "stack": [
+        "C# .NET 9",
+        "Python",
+        "PHP",
+        "React",
+        "Redis",
+        "Azure SQL",
+        "Azure Storage"
+      ]
+    },
+    {
+      "company": "IMPLY",
+      "start": "2023-11",
+      "bullets": [
+        {
+          "text": {
+            "pt": "Liderei um time de {{TODO: nº de pessoas}} pessoas na reescrita do front-end do e-commerce ElevenTickets, que já gerou mais de R$ 3 milhões.",
+            "en": "Led a team of {{TODO: team size}} people in the front-end rewrite of the ElevenTickets e-commerce, which has generated over R$ 3 million."
+          },
+          "fallback": {
+            "pt": "Liderei o time de front-end na reescrita do e-commerce ElevenTickets (+R$ 3 milhões em vendas).",
+            "en": "Led the front-end team in the rewrite of the ElevenTickets e-commerce (over R$ 3 million in sales)."
+          }
+        },
+        {
+          "text": {
+            "pt": "Construí o checkout com mapa de assentos interativo, cupons e login social, melhorando {{TODO: métrica de performance ou conversão, ex. LCP de X s para Y s}}.",
+            "en": "Built the checkout with an interactive seating map, coupons and social login, improving {{TODO: performance or conversion metric, e.g. LCP from X s to Y s}}."
+          },
+          "fallback": {
+            "pt": "Construí o checkout com mapa de assentos interativo, cupons, seguro de ingresso e login social.",
+            "en": "Built the checkout with an interactive seating map, coupons, ticket insurance and social login."
+          }
+        },
+        {
+          "text": {
+            "pt": "Internalizei GA4 e Meta Pixel, eliminando terceiros e reduzindo {{TODO: % ou valor de custo reduzido}}.",
+            "en": "Brought GA4 and Meta Pixel in-house, removing contractors and cutting {{TODO: % or amount of cost saved}}."
+          },
+          "fallback": {
+            "pt": "Internalizei GA4 e Meta Pixel, eliminando a contratação de terceiros para analytics e rastreamento.",
+            "en": "Brought GA4 and Meta Pixel in-house, removing the need for analytics and tracking contractors."
+          }
+        }
+      ],
+      "stack": [
+        "Vue 3",
+        "Nuxt",
+        "TypeScript",
+        "Pinia",
+        "Vuetify",
+        "Vite",
+        "Cypress",
+        "GA4"
+      ]
+    },
+    {
+      "company": "AWRIGHT",
+      "start": "2023-08",
+      "bullets": [
+        {
+          "text": {
+            "pt": "Liderei o MVP de gestão de megaprojetos para a CMPC, entregue em 3 meses para {{TODO: nº de usuários e se foi para produção}}.",
+            "en": "Led the mega-project management MVP for CMPC, delivered in 3 months to {{TODO: number of users and whether it went to production}}."
+          },
+          "fallback": {
+            "pt": "Liderei o MVP de um sistema de gestão de megaprojetos para a CMPC, entregue em 3 meses.",
+            "en": "Led the MVP of a mega-project management system for CMPC, delivered in 3 months."
+          }
+        },
+        {
+          "pt": "Implementei perfis de acesso, contas a pagar e receber, KPIs e aderência à ISO 50001.",
+          "en": "Implemented role-based access, accounts payable and receivable, KPIs and ISO 50001 compliance."
+        }
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "C#",
+        "ASP.NET Core",
+        "SQL Server",
+        "Docker",
+        "Azure DevOps"
+      ]
+    },
+    {
+      "company": "MK Solutions",
+      "start": "2022-07",
+      "bullets": [
+        {
+          "pt": "Desenvolvi interfaces do MVP de um ERP e de uma plataforma financeira em React e Next.js.",
+          "en": "Built interfaces for the MVP of an ERP and a financial platform in React and Next.js."
+        },
+        {
+          "pt": "Integrei APIs de pagamento e implementei conciliação bancária, cobrança e fluxo de caixa.",
+          "en": "Integrated payment APIs and implemented bank reconciliation, collections and cash flow."
+        }
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Redux",
+        "Tailwind CSS",
+        "Radix UI"
+      ]
+    },
+    {
+      "company": "MK Solutions",
+      "start": "2021-10",
+      "bullets": [
+        {
+          "pt": "Prestei suporte a provedores de internet, instalando ERPs e servidores RADIUS em Linux.",
+          "en": "Supported internet providers, installing ERP systems and RADIUS servers on Linux."
+        }
+      ],
+      "stack": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "Psycat",
+      "description": {
+        "pt": "Gestão para consultórios de psicologia: agenda, prontuário, financeiro e assistente com IA.",
+        "en": "Practice management for psychologists: scheduling, records, finances and an AI assistant."
+      },
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Prisma",
+        "PostgreSQL",
+        "Claude",
+        "MCP"
+      ],
+      "url": "https://psycat.online"
+    },
+    {
+      "name": {
+        "pt": "Portfólio",
+        "en": "Portfolio"
+      },
+      "description": {
+        "pt": "Sincroniza o LinkedIn toda semana e resume experiências com a API do Claude, em PT e EN.",
+        "en": "Syncs LinkedIn every week and summarizes experience with the Claude API, in PT and EN."
+      },
+      "stack": [
+        "TypeScript",
+        "Three.js",
+        "Claude API",
+        "GitHub Actions"
+      ],
+      "url": "https://tulliorauber.com"
+    },
+    {
+      "name": "{{TODO: nome do projeto com agentes de IA ou MCP}}",
+      "description": "{{TODO: 1 linha, ex. agente que consulta dados via MCP e responde com Claude}}",
+      "stack": [
+        "{{TODO: stack, ex. Python, OpenAI, MCP}}"
+      ],
+      "url": "{{TODO: link https do repositório ou demo}}"
+    },
+    {
+      "name": "{{TODO: nome do projeto com Whisper ou OpenAI}}",
+      "description": "{{TODO: 1 linha, ex. transcrição de áudios com Whisper e resumo com LLM}}",
+      "stack": [
+        "{{TODO: stack, ex. Node.js, Whisper, OpenAI}}"
+      ],
+      "url": "{{TODO: link https do repositório ou demo}}"
+    }
+  ],
+  "technologies": [
+    {
+      "label": "Front-end",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Vue",
+        "Nuxt",
+        "React Native",
+        "Tailwind CSS",
+        "TanStack Query"
+      ]
+    },
+    {
+      "label": "Back-end",
+      "items": [
+        "C# .NET",
+        "ASP.NET Core",
+        "Node.js",
+        "NestJS",
+        "Python",
+        "PHP",
+        { "pt": "APIs REST", "en": "REST APIs" },
+        { "pt": "Microsserviços", "en": "Microservices" }
+      ]
+    },
+    {
+      "label": {
+        "pt": "Dados e Cloud",
+        "en": "Data and Cloud"
+      },
+      "items": [
+        "PostgreSQL",
+        "SQL Server",
+        "Redis",
+        "ETL",
+        "Azure",
+        "Docker",
+        "GitHub Actions",
+        "Azure DevOps"
+      ]
+    },
+    {
+      "label": {
+        "pt": "IA",
+        "en": "AI"
+      },
+      "items": [
+        "LLMs",
+        { "pt": "Agentes de IA", "en": "AI agents" },
+        "MCP",
+        "OpenAI",
+        "Claude",
+        "Prompt engineering"
+      ]
+    },
+    {
+      "label": {
+        "pt": "Testes e Práticas",
+        "en": "Testing and Practices"
+      },
+      "items": [
+        "Jest",
+        "Vitest",
+        "Playwright",
+        "Cypress",
+        "Scrum/Kanban"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "pt": "Português",
+        "en": "Portuguese"
+      },
+      "level": {
+        "pt": "nativo",
+        "en": "native"
+      }
+    },
+    {
+      "name": {
+        "pt": "Inglês",
+        "en": "English"
+      },
+      "level": { "pt": "intermediário", "en": "intermediate" }
+    }
+  ],
+  "education": [
+    {
+      "school": "UNOPAR",
+      "name": "UNOPAR",
+      "degree": {
+        "pt": "Bacharelado em Engenharia de Software",
+        "en": "Bachelor's in Software Engineering"
+      }
+    },
+    {
+      "school": "SENAI",
+      "degree": {
+        "pt": "Técnico em Programação de Computadores",
+        "en": "Technical Degree in Computer Programming"
+      }
+    },
+    {
+      "school": "Ernesto Alves de Oliveira",
+      "hidden": true
+    }
+  ],
+  "certifications": {
+    "featured": [
+      "Estrutura de Dados e Algoritmos",
+      "JavaScript Essentials 1 (JSE)"
+    ]
+  }
+}

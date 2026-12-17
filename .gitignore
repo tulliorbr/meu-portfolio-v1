@@ -2,5 +2,7 @@ node_modules
 dist
 public/curriculo.pdf
 public/resume.pdf
+public/curriculo-sem-foto.pdf
+public/resume-no-photo.pdf
 .env
 *.log

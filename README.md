@@ -45,7 +45,7 @@ Site estático (Vite + TypeScript + three.js) com:
 * **Trajetória, formação, certificações, idiomas e foto** vindos do LinkedIn, sincronizados automaticamente.
 * **Tecnologias** como uma rede neural interativa: passe o mouse para disparar sinapses, clique para fixar, arraste para girar.
 * **Projetos** e **tecnologias** editados manualmente.
-* **Currículo em PDF** gerado a cada build a partir dos mesmos dados do LinkedIn: `curriculo.pdf` (PT) e `resume.pdf` (EN).
+* **Currículo em PDF** gerado a cada build a partir do LinkedIn mais a curadoria de `content/resume.json`: `curriculo.pdf` e `curriculo-sem-foto.pdf` (PT), `resume.pdf` e `resume-no-photo.pdf` (EN). Uma coluna, fonte Inter embutida, 1 página.
 
 ## Como o LinkedIn é lido
 
@@ -79,7 +79,8 @@ Fluxo (`.github/workflows/site.yml`):
 | `content/technologies.json` | neurônios: `id`, `name`, `group` (cor), `links` (sinapses com outras tecnologias), `note` |
 | `content/projects.json` | projetos: `name`, `year`, `summary`, `description`, `links` (`label` + `url`), `images`, `technologies` (ids) |
 | `content/linkedin-i18n.json` | traduções dos textos que vêm do LinkedIn (veja abaixo) |
-| `content/experience-summaries.json` | "Sobre" e resumo curto (PT/EN) de cada experiência, usados no PDF do currículo (gerados pelo Claude) |
+| `content/resume.json` | curadoria do currículo em PDF, com prioridade sobre o LinkedIn (veja abaixo) |
+| `content/experience-summaries.json` | resumo curto (PT/EN) de cada experiência, usado no PDF só quando o cargo não tem bullets em `content/resume.json` (gerados pelo Claude) |
 
 Todo texto manual aceita uma string (igual nos dois idiomas) ou `{ "pt": "...", "en": "..." }`.
 Os testes recusam ids inexistentes, links que não sejam `https`, e travessões.
@@ -94,7 +95,12 @@ cada item de `pairs` é `{ "pt": "...", "en": "..." }`: se o texto do LinkedIn f
 o site mostra o lado do idioma escolhido. `keep` lista textos iguais nos dois idiomas (nomes de tecnologias).
 Quando você edita algo no LinkedIn, o texto novo aparece como está até ganhar um par; `npm run i18n` lista o que falta.
 
-**Resumos no currículo:** o PDF nunca copia textos do LinkedIn. O "Sobre" (`about`) e o resumo de cada experiência (`summaries`, achado pela empresa e pelo mês de início, `"2025-09"`) ficam em `content/experience-summaries.json` e são escritos pelo Claude (`claude-opus-5-5`) a cada sync:
+**Curadoria do currículo (`content/resume.json`):** tem prioridade sobre o LinkedIn. Do LinkedIn vêm os cargos (título, empresa, datas), a formação e as certificações; daqui vêm o título do cabeçalho, o contato, o resumo (`{years}` vira os anos desde `careerStart`), de 2 a 4 bullets e a linha "Stack" por cargo (achados pela empresa e pelo mês de início), projetos, tecnologias em linhas por categoria, idiomas, como mostrar cada formação (`hidden` esconde) e até 3 certificações em `featured`. `showPhoto` liga a foto em `curriculo.pdf`/`resume.pdf`.
+
+* Fato que ainda falta vira `{{TODO: ...}}`. Texto com TODO nunca entra no PDF: o bullet usa o `fallback` (se tiver) ou fica de fora. `npm run resume` lista todos os TODOs pendentes e avisa se o PDF passou de 1 página.
+* Cargo sem bullets aqui usa o resumo do Claude (abaixo) quebrado em frases; sem ele, a descrição do LinkedIn em frases.
+
+**Resumos no currículo:** o resumo de cada experiência (`summaries`, achado pela empresa e pelo mês de início, `"2025-09"`) fica em `content/experience-summaries.json` e é escrito pelo Claude (`claude-opus-5-5`) a cada sync:
 
 * Cada resumo guarda em `source` uma impressão digital do texto do LinkedIn de onde veio. Experiência nova, ou cargo, descrição ou competências editados no LinkedIn: o Claude escreve de novo, em PT e EN. O "Sobre" é refeito quando muda o título, o sobre ou a trajetória.
 * Sem mudanças, a API não é chamada (custo zero). Todas as mudanças de um sync vão numa única chamada.
