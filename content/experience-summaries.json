@@ -20,10 +20,10 @@
       "company": "IMPLY",
       "start": "2023-11",
       "summary": {
-        "pt": "Liderei o time de front-end na reescrita completa do e-commerce de ingressos ElevenTickets, que já gerou mais de R$ 3 milhões, e internalizei as integrações de analytics e pixels, reduzindo custos com terceiros. Vue, Nuxt, Pinia e Vuetify.",
-        "en": "I led the front-end team in a full rewrite of the ElevenTickets ticketing e-commerce, which has generated over R$ 3 million, and brought analytics and pixel integrations in-house, cutting contractor costs. Vue, Nuxt, Pinia and Vuetify."
+        "pt": "Liderei o time de front-end na reescrita completa do e-commerce de ingressos Eleventickets, que gerou mais de R$ 3 milhões, mantive o portal administrativo e internalizei as integrações de analytics e pixels, reduzindo custos com terceiros. Vue, Nuxt.js, Pinia e Vuetify.",
+        "en": "I led the front-end team in a full rewrite of the Eleventickets ticketing e-commerce, which generated over R$ 3 million, maintained the admin portal and brought analytics and pixel integrations in-house, cutting contractor costs. Vue, Nuxt.js, Pinia and Vuetify."
       },
-      "source": "0878d5c9e762"
+      "source": "ce4ce0fbaf2b"
     },
     {
       "company": "AWRIGHT",
@@ -51,6 +51,15 @@
         "en": "I provided advanced technical support via chat and remote access, installing and configuring ERP systems and RADIUS servers for clients, and was recognized by the company for handling a high volume of requests with quality. Linux, PostgreSQL, MikroTik, Proxmox and Jenkins."
       },
       "source": "35a33d5bd243"
+    },
+    {
+      "company": "IMPLY",
+      "start": "2023-11",
+      "summary": {
+        "pt": "Liderei o time de front-end na reescrita completa do e-commerce de ingressos ElevenTickets, que já gerou mais de R$ 3 milhões, e internalizei as integrações de analytics e pixels, reduzindo custos com terceiros. Vue, Nuxt, Pinia e Vuetify.",
+        "en": "I led the front-end team in a full rewrite of the ElevenTickets ticketing e-commerce, which has generated over R$ 3 million, and brought analytics and pixel integrations in-house, cutting contractor costs. Vue, Nuxt, Pinia and Vuetify."
+      },
+      "source": "0878d5c9e762"
     },
     {
       "company": "Data4Company",

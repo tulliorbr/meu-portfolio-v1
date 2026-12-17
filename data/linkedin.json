@@ -42,7 +42,7 @@
         "month": 9
       },
       "current": false,
-      "description": "I actively contribute to the development, maintenance, and continuous improvement of ticketing systems through Eleventickets' e-commerce platform (eleventickets.com). I am responsible for developing new features and maintaining the administrative portal, while also contributing to other products within the company's ticketing ecosystem, which serves events of all types across Brazil.\n\nKey Achievements:\n\nComplete E-commerce Rebuild: Led the front-end team in a complete restructuring and ground-up rewrite of the company's e-commerce platform, resulting in a more robust, scalable, and efficient solution. The new front-end has already been tested, generating over BRL 3 million in revenue.\n\nCost Reduction: Eliminated the need for external contractors for analytics and tracking pixel integrations by developing in-house solutions, streamlining processes and reducing operational costs.\n\nTechnologies and tools used:\n- Front-end: Vue 2, Vue 3, Pinia, Nuxt.js, Vuetify, Vuex, React.js, Vanilla JavaScript, CSS.\n- Tools: Bitbucket, i18n, Gulp.\n- Integrations: GA4 (Google Analytics 4), Meta Pixel, Protect Group.",
+      "description": "I actively contributed to the development, maintenance, and continuous improvement of ticketing systems through Eleventickets' e-commerce platform (eleventickets.com). I was responsible for developing new features and maintaining the administrative portal, while also contributing to other products within the company's ticketing ecosystem, which served events of all types across Brazil.\n\n**Key Achievements:**\n\n**Complete E-commerce Rebuild:** Led the front-end team in a complete restructuring and ground-up rewrite of the company's e-commerce platform, resulting in a more robust, scalable, and efficient solution. The new front-end was successfully tested, generating over BRL 3 million in revenue.\n\n**Cost Reduction:** Eliminated the need for external contractors for analytics and tracking pixel integrations by developing in-house solutions, streamlining processes and reducing operational costs.\n\n**Technologies and tools used:**\n- Front-end: Vue 2, Vue 3, Pinia, Nuxt.js, Vuetify, Vuex, React.js, Vanilla JavaScript, CSS.\n- Tools: Bitbucket, i18n, Gulp.\n- Integrations: GA4 (Google Analytics 4), Meta Pixel, Protect Group.",
       "skills": []
     },
     {
@@ -243,5 +243,5 @@
     "JavaScript",
     "Desenvolvimento web"
   ],
-  "syncedAt": "2026-12-17T19:58:12.824Z"
+  "syncedAt": "2026-12-17T22:56:40.246Z"
 }
