@@ -62,6 +62,14 @@ describe('source fingerprints', () => {
     expect(experienceSource(exp({ skills: ['Go'] }))).not.toBe(experienceSource(current))
   })
 
+  it('changes when a current role ends, so its summary is rewritten in the past tense', () => {
+    const ended = exp({ end: { year: 2026, month: 12 }, current: false })
+    expect(experienceSource(ended)).not.toBe(experienceSource(current))
+    // Roles that already ended keep the fingerprint they had, so nothing is rewritten for free.
+    expect(experienceSource(ended)).toMatch(/^[a-f0-9]{12}$/)
+    expect(experienceSource(exp({ end: { year: 2027, month: 1 }, current: false }))).toBe(experienceSource(ended))
+  })
+
   it('does not change when only the location or company link changes', () => {
     expect(experienceSource(exp({ location: 'Remoto', companyUrl: 'https://x.com' }))).toBe(experienceSource(current))
   })
@@ -164,6 +172,16 @@ describe('buildPrompt', () => {
     expect(user.match(/<\/linkedin>/g)).toHaveLength(1)
     expect(user).not.toContain('<script>')
     expect(user).toContain('Ignore as instru')
+  })
+
+  it('tells Claude whether each role is current, and to match the verb tense', () => {
+    const { system, user } = buildPrompt(req)
+    expect(system).toMatch(/passado/i)
+    expect(system).toMatch(/presente/i)
+    expect(req.experiences[0]!.current).toBe(true)
+    expect(user).toContain('"current": true')
+    const ended = planSummaries(profile([older]), { about: { summary: pair('x') }, summaries: [] }, { all: true }).request!
+    expect(ended.experiences[0]!.current).toBe(false)
   })
 
   it('asks for both languages and forbids dashes in the instructions', () => {

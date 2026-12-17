@@ -7,7 +7,7 @@ const req: SummaryRequest = {
   about: null,
   examples: [],
   experiences: [
-    { id: 'e0', company: 'Nova', title: 'Dev', employmentType: 'Full-time', period: '2026-11 até hoje', description: 'Faço APIs.', skills: [] },
+    { id: 'e0', company: 'Nova', title: 'Dev', employmentType: 'Full-time', period: '2026-11 até hoje', current: true, description: 'Faço APIs.', skills: [] },
   ],
 }
 const answer = { about: null, experiences: [{ id: 'e0', pt: 'Faço APIs.', en: 'I build APIs.' }] }
