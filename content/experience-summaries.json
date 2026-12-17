@@ -51,69 +51,6 @@
         "en": "I provided advanced technical support via chat and remote access, installing and configuring ERP systems and RADIUS servers for clients, and was recognized by the company for handling a high volume of requests with quality. Linux, PostgreSQL, MikroTik, Proxmox and Jenkins."
       },
       "source": "35a33d5bd243"
-    },
-    {
-      "company": "IMPLY",
-      "start": "2023-11",
-      "summary": {
-        "pt": "Liderei o time de front-end na reescrita completa do e-commerce de ingressos ElevenTickets, que já gerou mais de R$ 3 milhões, e internalizei as integrações de analytics e pixels, reduzindo custos com terceiros. Vue, Nuxt, Pinia e Vuetify.",
-        "en": "I led the front-end team in a full rewrite of the ElevenTickets ticketing e-commerce, which has generated over R$ 3 million, and brought analytics and pixel integrations in-house, cutting contractor costs. Vue, Nuxt, Pinia and Vuetify."
-      },
-      "source": "0878d5c9e762"
-    },
-    {
-      "company": "Data4Company",
-      "start": "2025-09",
-      "summary": {
-        "pt": "Desenvolvo e mantenho sistemas e microsserviços de ETL para dados financeiros de BPOs, garantindo integridade, automação e eficiência no processamento de grandes volumes. React, C# .NET 9, Python, PHP, Redis e Azure.",
-        "en": "I build and maintain ETL systems and microservices for financial data at BPO firms, ensuring integrity, automation and efficiency when processing large volumes. React, C# .NET 9, Python, PHP, Redis and Azure."
-      },
-      "source": "49464fc0d904"
-    },
-    {
-      "company": "Data4Company",
-      "start": "2025-09",
-      "summary": {
-        "pt": "Desenvolvo e mantenho sistemas e microsserviços de ETL para dados financeiros de BPOs, com foco em integridade, automação e processamento de grandes volumes. React, C# .NET 9, Python, PHP, Redis e Azure.",
-        "en": "I build and maintain ETL systems and microservices for financial data at BPO firms, focused on integrity, automation and large data volumes. React, C# .NET 9, Python, PHP, Redis and Azure."
-      },
-      "source": "7b6dd3a247dd"
-    },
-    {
-      "company": "IMPLY",
-      "start": "2023-11",
-      "summary": {
-        "pt": "Liderei o front-end do e-commerce de ingressos ElevenTickets: reescrevi a plataforma do zero, que já faturou mais de R$ 3 milhões, e trouxe para dentro de casa as integrações de analytics e pixels, cortando custos com terceiros. Vue, Nuxt, Pinia e Vuetify.",
-        "en": "I led the front-end of the ElevenTickets ticketing e-commerce: I rewrote the platform from scratch, which has generated more than R$ 3 million, and brought analytics and pixel integrations in-house, cutting contractor costs. Vue, Nuxt, Pinia and Vuetify."
-      },
-      "source": "844f1c85b4e8"
-    },
-    {
-      "company": "AWRIGHT",
-      "start": "2023-08",
-      "summary": {
-        "pt": "Desenvolvi sites e sistemas sob medida de ponta a ponta, com React e TypeScript no front e APIs em C# e ASP.NET Core. Ajudei a entregar em 3 meses o MVP de um gestor de mega projetos para a CMPC.",
-        "en": "I built custom websites and systems end to end, with React and TypeScript on the front and C# and ASP.NET Core APIs. I helped deliver in 3 months the MVP of a mega project manager for CMPC."
-      },
-      "source": "bd52f48abb0d"
-    },
-    {
-      "company": "MK Solutions",
-      "start": "2022-07",
-      "summary": {
-        "pt": "Participei da construção do MVP de um ERP com React, TypeScript, Next.js e Redux, em times ágeis com Scrum e Kanban.",
-        "en": "I helped build the MVP of an ERP with React, TypeScript, Next.js and Redux, in agile teams using Scrum and Kanban."
-      },
-      "source": "5098f0fb2a9e"
-    },
-    {
-      "company": "MK Solutions",
-      "start": "2021-10",
-      "summary": {
-        "pt": "Suporte técnico remoto a provedores de internet, com instalação de ERP e Radius em servidores Linux e configuração de concentradores, DNS e certificados SSL.",
-        "en": "Remote technical support for internet providers, installing ERP and Radius on Linux servers and configuring network concentrators, DNS and SSL certificates."
-      },
-      "source": "a8f58ccecb72"
     }
   ]
 }
