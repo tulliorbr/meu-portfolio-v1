@@ -1,20 +1,20 @@
 {
   "about": {
     "summary": {
-      "pt": "Sou engenheiro de software full stack, formado em Engenharia de Software, com experiência em arquitetura, produtos digitais e integração de sistemas para e-commerce, finanças e aplicações corporativas. Já liderei times e melhorias de produto, buscando soluções escaláveis e sustentáveis. Trabalho com React, Vue, TypeScript, C# .NET, Node.js, Python, PHP, SQL e Azure.",
-      "en": "I'm a full stack software engineer with a degree in Software Engineering and experience in architecture, digital products and systems integration for e-commerce, finance and enterprise applications. I've led teams and product improvements, aiming for scalable and sustainable solutions. I work with React, Vue, TypeScript, C# .NET, Node.js, Python, PHP, SQL and Azure."
+      "pt": "Engenheiro de Software full stack com experiência em arquitetura, desenvolvimento de produtos digitais e integração de sistemas, com maior foco no front-end. Contribuí com e-commerces, sistemas financeiros, aplicações corporativas e microsserviços, liderando melhorias de produto e times de desenvolvimento. Trabalho com React, Vue, TypeScript, C# .NET, Node.js, Python, PHP, SQL e Azure.",
+      "en": "Full stack Software Engineer experienced in architecture, digital product development and systems integration, with a stronger focus on front-end. I have contributed to e-commerce platforms, financial systems, enterprise applications and microservices, leading product improvements and development teams. I work with React, Vue, TypeScript, C# .NET, Node.js, Python, PHP, SQL and Azure."
     },
-    "source": "17822e4c6c41"
+    "source": "b5f24e6b9857"
   },
   "summaries": [
     {
       "company": "Data4Company",
       "start": "2025-09",
       "summary": {
-        "pt": "Desenvolvo e mantenho sistemas e microsserviços de ETL para dados financeiros de BPOs, garantindo integridade, automação e eficiência no processamento de grandes volumes. React, C# .NET 9, Python, PHP, Redis e Azure.",
-        "en": "I build and maintain ETL systems and microservices for financial data at BPO firms, ensuring integrity, automation and efficiency when processing large volumes. React, C# .NET 9, Python, PHP, Redis and Azure."
+        "pt": "Desenvolvo e mantenho sistemas e microsserviços de ETL para dados financeiros de BPOs, garantindo integridade, automação e eficiência no tratamento de grandes volumes e evoluindo a arquitetura de integração. React, C# .NET 9, Python, PHP, Redis e Azure.",
+        "en": "I build and maintain ETL systems and microservices for financial data at BPO firms, ensuring integrity, automation and efficiency when handling large volumes while evolving the integration architecture. React, C# .NET 9, Python, PHP, Redis and Azure."
       },
-      "source": "49464fc0d904"
+      "source": "4c5b721e2e91"
     },
     {
       "company": "IMPLY",
@@ -51,6 +51,15 @@
         "en": "I provided advanced technical support via chat and remote access, installing and configuring ERP systems and RADIUS servers for clients, and was recognized by the company for handling a high volume of requests with quality. Linux, PostgreSQL, MikroTik, Proxmox and Jenkins."
       },
       "source": "35a33d5bd243"
+    },
+    {
+      "company": "Data4Company",
+      "start": "2025-09",
+      "summary": {
+        "pt": "Desenvolvo e mantenho sistemas e microsserviços de ETL para dados financeiros de BPOs, garantindo integridade, automação e eficiência no processamento de grandes volumes. React, C# .NET 9, Python, PHP, Redis e Azure.",
+        "en": "I build and maintain ETL systems and microservices for financial data at BPO firms, ensuring integrity, automation and efficiency when processing large volumes. React, C# .NET 9, Python, PHP, Redis and Azure."
+      },
+      "source": "49464fc0d904"
     },
     {
       "company": "Data4Company",

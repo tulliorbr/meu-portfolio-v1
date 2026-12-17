@@ -19,9 +19,12 @@
         "year": 2025,
         "month": 9
       },
-      "end": null,
-      "current": true,
-      "description": "Atuo no desenvolvimento de soluções focadas em ETL de dados financeiros para BPOs financeiros, garantindo a integridade, automação e eficiência dos processos de tratamento de grandes volumes de dados. Trabalho no desenvolvimento e sustentação de sistemas e microserviços que suportam operações críticas, contribuindo para a evolução da arquitetura e melhoria contínua das rotinas de integração e processamento de informações.\n\nTecnologias e ferramentas utilizadas:\nLinguagens e frameworks: React.js, C# dotnet 9, Python, PHP (microserviços)\nInfraestrutura e dados: Redis (filas), Azure SQL Database, Azure Storage e demais serviços Azure\nOutros: Ferramentas e recursos da Azure para monitoramento, integração e deploy contínuo",
+      "end": {
+        "year": 2026,
+        "month": 12
+      },
+      "current": false,
+      "description": "Atuei no desenvolvimento de soluções focadas em ETL de dados financeiros para BPOs financeiros, garantindo a integridade, automação e eficiência dos processos de tratamento de grandes volumes de dados. Trabalhei no desenvolvimento e sustentação de sistemas e microserviços que suportam operações críticas, contribuindo para a evolução da arquitetura e melhoria contínua das rotinas de integração e processamento de informações.\n\nTecnologias e ferramentas utilizadas:\nLinguagens e frameworks: React.js, C# dotnet 9, Python, PHP (microserviços)\nInfraestrutura e dados: Redis (filas), Azure SQL Database, Azure Storage e demais serviços Azure\nOutros: Ferramentas e recursos da Azure para monitoramento, integração e deploy contínuo",
       "skills": []
     },
     {
@@ -202,6 +205,11 @@
   ],
   "languages": [],
   "skills": [
+    "Otimização para mecanismos de busca (SEO)",
+    "Design de layout",
+    "Three.js",
+    "Google Cloud Platform (GCP)",
+    "Docker",
     "Algoritmos",
     "Estruturas de dados",
     "PHP",
@@ -235,5 +243,5 @@
     "JavaScript",
     "Desenvolvimento web"
   ],
-  "syncedAt": "2026-12-13T23:25:07.001Z"
+  "syncedAt": "2026-12-17T19:58:12.824Z"
 }
