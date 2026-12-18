@@ -20,19 +20,18 @@ describe('pick', () => {
 
 describe('detectLang', () => {
   it('prefers the url parameter', () => {
-    expect(detectLang({ param: 'en', stored: 'pt', browser: ['pt-BR'] })).toBe('en')
+    expect(detectLang({ param: 'pt', stored: 'en' })).toBe('pt')
   })
   it('then the stored choice', () => {
-    expect(detectLang({ param: null, stored: 'en', browser: ['pt-BR'] })).toBe('en')
+    expect(detectLang({ param: null, stored: 'pt' })).toBe('pt')
   })
-  it('then the browser language', () => {
-    expect(detectLang({ browser: ['pt-BR', 'en'] })).toBe('pt')
-    expect(detectLang({ browser: ['de-DE', 'en-US'] })).toBe('en')
-    expect(detectLang({ browser: ['fr'] })).toBe('en')
+  it('then English, the home language, whatever the browser speaks', () => {
+    expect(detectLang({})).toBe('en')
+    expect(detectLang({ param: null, stored: null })).toBe('en')
+    expect(detectLang({ param: 'pt' })).toBe('pt')
   })
   it('ignores junk values', () => {
-    expect(detectLang({ param: '<script>', stored: 'xx', browser: ['pt'] })).toBe('pt')
-    expect(detectLang({})).toBe('pt')
+    expect(detectLang({ param: '<script>', stored: 'xx' })).toBe('en')
   })
 })
 

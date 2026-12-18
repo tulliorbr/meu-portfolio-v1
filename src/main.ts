@@ -67,7 +67,7 @@ const savedView = (() => {
 })()
 // The list is easier to read on a small screen; the network stays one tap away.
 let techView: 'net' | 'list' = savedView === 'list' || savedView === 'net' ? savedView : narrow ? 'list' : 'net'
-let lang = detectLang({ param: new URLSearchParams(location.search).get('lang'), stored: storage.get(), browser: navigator.languages })
+let lang = detectLang({ param: new URLSearchParams(location.search).get('lang'), stored: storage.get() })
 let t: UIStrings = UI[lang]
 // The boot script already painted the saved theme; this keeps the picker in step with it.
 let theme: ThemeId = (() => {
