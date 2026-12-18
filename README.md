@@ -20,7 +20,7 @@
 
 Portfólio pessoal sem framework: TypeScript puro, three.js e muito cuidado com os detalhes. Os dados de carreira vêm do LinkedIn sozinhos, toda semana, e o currículo em PDF é gerado a cada deploy.
 
-*Personal portfolio with no framework: plain TypeScript and three.js. Career data syncs from LinkedIn every week, and the PDF resume is rebuilt on every deploy. Available in English at [tulliorauber.com/?lang=en](https://tulliorauber.com/?lang=en).*
+*Personal portfolio with no framework: plain TypeScript and three.js. Career data syncs from LinkedIn every week, and the PDF resume is rebuilt on every deploy. English is the main language at [tulliorauber.com](https://tulliorauber.com); Portuguese is at [tulliorauber.com/?lang=pt](https://tulliorauber.com/?lang=pt).*
 
 ### Destaques
 
@@ -39,7 +39,7 @@ Portfólio pessoal sem framework: TypeScript puro, three.js e muito cuidado com 
 
 Site estático (Vite + TypeScript + three.js) com:
 
-* **Português e inglês** em tudo: botão PT / EN no topo, `?lang=en` no link, e escolha automática pelo idioma do navegador.
+* **Inglês e português** em tudo, com **inglês como idioma principal**: o site abre em inglês; o botão PT / EN no topo ou `?lang=pt` no link mudam para português, e a escolha fica salva.
 * **Frase de impacto** e o **Froid**, um Shih Tzu 3D tosadinho que segue o mouse, pisca, abana o rabo, fica curioso, dorme se você some e dá *zoomies* (clique nele várias vezes ou digite `auau` / `woof`).
 * **Easter egg**: digite `froid`, dê dois cliques no mascote ou clique na patinha do rodapé para abrir a ficha secreta do Froid.
 * **Trajetória, formação, certificações, idiomas e foto** vindos do LinkedIn, sincronizados automaticamente.

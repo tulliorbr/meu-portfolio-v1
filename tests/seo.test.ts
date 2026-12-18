@@ -15,7 +15,7 @@ describe('search engines', () => {
   it('lists both languages in the sitemap, each pointing at the other', () => {
     const xml = readFileSync(join(pub, 'sitemap.xml'), 'utf8')
     const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
-    expect(locs).toEqual(['https://tulliorauber.com/', 'https://tulliorauber.com/?lang=en'])
+    expect(locs).toEqual(['https://tulliorauber.com/', 'https://tulliorauber.com/?lang=pt'])
     expect(xml.match(/hreflang="pt-BR"/g)).toHaveLength(2)
     expect(xml.match(/hreflang="en"/g)).toHaveLength(2)
   })

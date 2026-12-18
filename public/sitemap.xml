@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tulliorauber.com/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tulliorauber.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://tulliorauber.com/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tulliorauber.com/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tulliorauber.com/?lang=pt" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tulliorauber.com/" />
   </url>
   <url>
-    <loc>https://tulliorauber.com/?lang=en</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tulliorauber.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://tulliorauber.com/?lang=en" />
+    <loc>https://tulliorauber.com/?lang=pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tulliorauber.com/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tulliorauber.com/?lang=pt" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tulliorauber.com/" />
   </url>
 </urlset>

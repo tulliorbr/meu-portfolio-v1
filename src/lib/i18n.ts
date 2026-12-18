@@ -10,11 +10,9 @@ export function pick(v: Localized, lang: Lang): string {
 
 const isLang = (v: unknown): v is Lang => typeof v === 'string' && (LANGS as readonly string[]).includes(v)
 
-/** URL parameter wins, then the visitor's last choice, then the browser. Portuguese is the home language. */
-export function detectLang(input: { param?: string | null; stored?: string | null; browser?: readonly string[] }): Lang {
+/** URL parameter wins, then the visitor's last choice. English is the home language; Portuguese is one click (or ?lang=pt) away. */
+export function detectLang(input: { param?: string | null; stored?: string | null }): Lang {
   if (isLang(input.param)) return input.param
   if (isLang(input.stored)) return input.stored
-  const browser = input.browser ?? []
-  if (!browser.length) return 'pt'
-  return browser.some((b) => b.toLowerCase().startsWith('pt')) ? 'pt' : 'en'
+  return 'en'
 }
