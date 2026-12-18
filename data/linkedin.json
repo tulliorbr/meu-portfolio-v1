@@ -1,7 +1,7 @@
 {
   "name": "Tullio Rauber",
-  "headline": "Engenheiro de Software • TS/JS • React • VUE • Node • Python • C# • PHP • React Native",
-  "about": "I hold a Bachelor's degree in Software Engineering and work in Full Stack development, with experience in software architecture, digital product development, and systems integration.Throughout my career, I have contributed to the development of products across different industries, ranging from e-commerce platforms and financial systems to enterprise applications and microservices. I have also led product improvement initiatives and development teams, consistently focusing on building scalable, efficient, and sustainable solutions.Key Areas of Expertise:- Software Architecture and Engineering.- Full Stack Development, with stronger experience in Front-end.- Digital Product Development and Evolution.- API, Systems, and Services Integration.- Application and Microservices Development.- Process Automation and Data Processing.- Leveraging AI to enhance software development and productivity.Core Technology Stack: React, Vue.js, TypeScript, JavaScript, C#, .NET, Node.js, PHP, Python, SQL, and cloud technologies, particularly Microsoft Azure.I believe software engineering goes far beyond writing code. It involves understanding problems, evaluating different scenarios, making sound technical decisions, and transforming real-world needs into well-structured solutions.My goal is to continue growing as a Software Engineer, contributing not only to implementation but also to the architectural and strategic decisions that drive product quality and continuous evolution.",
+  "headline": "Software Engineer | Full Stack Development | Software Architecture | AI & LLMs | React | TypeScript | JavaScript | Node.js | Python | C# | .NET | PHP | Vue.js",
+  "about": "Full Stack Software Engineer with a Bachelor's degree in Software Engineering, focused on software architecture, digital products, and generative AI applications. I build solutions end-to-end, from front-end to database, and have taken products to production across e-commerce, finance, business intelligence, and healthcare.\n\nAI, LLMs & Agents:\n• Production LLM integrations with OpenAI (GPT, Responses API) and Anthropic (Claude API)\n• Structured Outputs (JSON Schema), tool/function calling, human-in-the-loop AI agents, and source-grounded web search\n• MCP (Model Context Protocol): MCP servers using Streamable HTTP and OAuth 2.1 (PKCE, Dynamic Client Registration)\n• Agentic RAG through tools and MCP, knowledge base grounding, and version-controlled prompt engineering\n• Multi-provider AI Gateway, guardrails, prompt injection defense, PII pseudonymization (LGPD), token management, and per-customer cost tracking\n• Browser-based speech-to-text using Whisper, Transformers.js, ONNX, and WebGPU\n• AI-assisted development: Claude Code, Codex, coding agents, and spec-driven development\n\nFront-end:\nReact, Next.js, Vue.js, Nuxt, TypeScript, JavaScript, Tailwind CSS, shadcn/ui, Ant Design, Vuetify, TanStack Query, Pinia, Zod, three.js, ECharts, Recharts, Storybook, accessibility (WCAG), SEO, PWA\n\nBack-end:\nC#, .NET, ASP.NET Core, Entity Framework, Dapper, GraphQL, SignalR, WebSockets, Node.js, Express, Python, FastAPI, Pandas, PHP, Laravel, REST APIs, OpenAPI\n\nData:\nSQL Server, PostgreSQL (Row-Level Security), Prisma, Supabase, Redis, message queues, background jobs, and ETL\n\nCloud & DevOps:\nAzure (App Service, Static Web Apps, Azure SQL, Blob Storage, Application Insights), Google Cloud Run, Firebase, Docker, GitHub Actions, Azure DevOps, OpenTelemetry\n\nArchitecture:\nClean Architecture, Domain-Driven Design (DDD), modular monoliths, microservices, multi-tenant SaaS, Transactional Outbox, idempotency, and real-time systems\n\nIntegrations:\nERPs (Omie, Bling, Conta Azul, Nibo), payment platforms (Stripe, PIX, Mercado Pago), Google Calendar, WhatsApp, OAuth 2.0, JWT\n\nQuality:\nVitest, Playwright, xUnit, pytest, Testcontainers, load testing (k6), and CI/CD\n\nI have led product evolution initiatives and development teams. I believe software engineering is about understanding problems, evaluating trade-offs, and making sound technical decisions, not just writing code. I aim to keep contributing to the architectural and strategic decisions that drive products forward while maintaining high standards of quality.",
   "location": "Santa Cruz do Sul, Rio Grande do Sul, Brazil",
   "linkedinUrl": "https://www.linkedin.com/in/tulliorrauber/",
   "photo": {
@@ -67,7 +67,7 @@
       "title": "Junior software developer",
       "company": "MK Solutions",
       "companyUrl": "https://www.linkedin.com/company/mksolutionssoftware/",
-      "location": "Remote",
+      "location": "",
       "employmentType": "Full-time",
       "start": {
         "year": 2022,
@@ -243,5 +243,5 @@
     "JavaScript",
     "Desenvolvimento web"
   ],
-  "syncedAt": "2026-12-17T22:56:40.246Z"
+  "syncedAt": "2026-12-18T20:30:14.994Z"
 }

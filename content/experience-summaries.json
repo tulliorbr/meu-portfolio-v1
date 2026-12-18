@@ -1,10 +1,10 @@
 {
   "about": {
     "summary": {
-      "pt": "Engenheiro de Software full stack com experiência em arquitetura, desenvolvimento de produtos digitais e integração de sistemas, com maior foco no front-end. Contribuí com e-commerces, sistemas financeiros, aplicações corporativas e microsserviços, liderando melhorias de produto e times de desenvolvimento. Trabalho com React, Vue, TypeScript, C# .NET, Node.js, Python, PHP, SQL e Azure.",
-      "en": "Full stack Software Engineer experienced in architecture, digital product development and systems integration, with a stronger focus on front-end. I have contributed to e-commerce platforms, financial systems, enterprise applications and microservices, leading product improvements and development teams. I work with React, Vue, TypeScript, C# .NET, Node.js, Python, PHP, SQL and Azure."
+      "pt": "Sou engenheiro de software full stack, formado em Engenharia de Software, com foco em arquitetura, produtos digitais e IA generativa. Construo soluções de ponta a ponta, já levei produtos à produção em e-commerce, finanças, BI e saúde e liderei times de desenvolvimento. Integro LLMs da OpenAI e Anthropic com agentes, MCP e RAG, usando React, TypeScript, C# .NET, Node.js, Python e Azure.",
+      "en": "I am a full stack software engineer with a degree in Software Engineering, focused on architecture, digital products and generative AI. I build solutions end to end, have taken products to production in e-commerce, finance, BI and healthcare, and have led development teams. I integrate OpenAI and Anthropic LLMs with agents, MCP and RAG, using React, TypeScript, C# .NET, Node.js, Python and Azure."
     },
-    "source": "b5f24e6b9857"
+    "source": "fad06663b035"
   },
   "summaries": [
     {
