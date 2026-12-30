@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { readFileSync, readdirSync, statSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { loadContent, validateContent } from '../src/lib/content'
 import { hasDash } from '../src/lib/text'
@@ -24,6 +24,23 @@ describe('committed content', () => {
     for (const f of [...walk(join(root, 'src')), join(root, 'index.html')]) {
       expect(hasDash(readFileSync(f, 'utf8')), f).toBe(false)
     }
+  })
+})
+
+describe('committed projects', () => {
+  it('only lists screenshots that exist in public/', () => {
+    for (const p of loadContent('pt').projects)
+      for (const img of p.images) expect(existsSync(join(root, 'public', img.file)), img.file).toBe(true)
+  })
+
+  it.each(['Syncora', 'Nexora', 'Finora'])('shows %s in both languages, with screenshots and its repository', (name) => {
+    const [pt, en] = (['pt', 'en'] as const).map((lang) => loadContent(lang).projects.find((p) => p.name === name))
+    expect(pt?.images.length).toBeGreaterThan(0)
+    expect(pt?.links.map((l) => l.url)).toContain(`https://github.com/tulliorbr/${name.toLowerCase()}`)
+    expect(pt?.description).toBeTruthy()
+    expect(en?.description).toBeTruthy()
+    expect(en?.summary).not.toBe(pt?.summary)
+    expect(en?.description).not.toBe(pt?.description)
   })
 })
 

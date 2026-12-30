@@ -153,6 +153,160 @@
         "vitest",
         "playwright"
       ]
+    },
+    {
+      "name": "Syncora",
+      "year": 2026,
+      "summary": {
+        "pt": "Colaboração em tempo real para times, com projetos, quadros Kanban e tarefas que se atualizam na tela de todo mundo sem recarregar.",
+        "en": "Real-time collaboration for teams, with projects, Kanban boards and tasks that update on everyone's screen without a reload."
+      },
+      "description": {
+        "pt": "Projeto autoral de código aberto, com React 19 no front e ASP.NET Core (.NET 10) com SignalR no back. O quadro mostra quem está online, avisa sobre menções e comentários ao vivo e, quando a rede cai, busca só o que perdeu, na ordem certa. Edições em campos diferentes se mesclam sozinhas; no mesmo campo, quem salvou por último vê as duas versões e escolhe. Por trás disso há um outbox transacional, eventos numerados por projeto, concorrência otimista e chaves de idempotência, para que nenhuma alteração se perca ou se repita. As permissões são conferidas no servidor em toda operação. Os testes usam um PostgreSQL real com Testcontainers, e os de ponta a ponta abrem dois navegadores ao mesmo tempo com Playwright. Foi construído com Spec-Driven Development, com as decisões de arquitetura documentadas no repositório.",
+        "en": "A personal open source project, with React 19 on the front end and ASP.NET Core (.NET 10) with SignalR on the back end. The board shows who is online, delivers mentions and comments live and, when the network drops, fetches only what was missed, in the right order. Edits to different fields merge on their own; on the same field, whoever saved last sees both versions and chooses. Behind it are a transactional outbox, events numbered per project, optimistic concurrency and idempotency keys, so no change is lost or repeated. Permissions are checked on the server in every operation. Tests run against a real PostgreSQL with Testcontainers, and the end to end ones open two browsers at once with Playwright. It was built with Spec-Driven Development, with the architecture decisions documented in the repository."
+      },
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tulliorbr/syncora"
+        }
+      ],
+      "images": [
+        {
+          "file": "projects/syncora-quadro.webp",
+          "alt": {
+            "pt": "Quadro Kanban do Syncora, com tarefas em quatro colunas, etiquetas, prioridades e responsáveis",
+            "en": "Syncora Kanban board, with tasks in four columns, labels, priorities and assignees"
+          }
+        },
+        {
+          "file": "projects/syncora-tarefa.webp",
+          "alt": {
+            "pt": "Tarefa aberta no Syncora, com prioridade, prazo, etiquetas e comentários com menções",
+            "en": "An open task in Syncora, with priority, due date, labels and comments with mentions"
+          }
+        }
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "vite",
+        "tailwind",
+        "tanstack-query",
+        "zod",
+        "c#",
+        "dotnet",
+        "signalr",
+        "ef-core",
+        "postgresql",
+        "opentelemetry",
+        "docker",
+        "github-actions",
+        "vitest",
+        "playwright"
+      ]
+    },
+    {
+      "name": "Nexora",
+      "year": 2026,
+      "summary": {
+        "pt": "SaaS multi-tenant para gestão de organizações, em construção por etapas. A base, o cadastro, o login e a recuperação de senha já estão prontos.",
+        "en": "A multi-tenant SaaS for managing organizations, being built in stages. The foundation, sign up, login and password recovery are ready."
+      },
+      "description": {
+        "pt": "Projeto autoral de código aberto, em React 19 e ASP.NET Core (.NET 10). Já funcionam o cadastro com confirmação de e-mail, o login, a recuperação de senha e o registro de auditoria. A sessão fica em cookies que o JavaScript não lê, com proteção CSRF, limite de tentativas e respostas que não revelam quem tem conta. O back-end é um monólito modular com PostgreSQL, em que a alteração, a auditoria e o e-mail são gravados na mesma transação, e a trilha de auditoria já é protegida por Row Level Security. O contrato OpenAPI é versionado e gera os tipos do cliente TypeScript. São mais de 200 testes automatizados, além dos cenários de ponta a ponta em desktop e celular. As próximas etapas trazem organizações isoladas por Row Level Security, convites, equipes, papéis e planos.",
+        "en": "A personal open source project, in React 19 and ASP.NET Core (.NET 10). Sign up with email confirmation, login, password recovery and audit logging already work. Sessions live in cookies that JavaScript cannot read, with CSRF protection, attempt limits and responses that never reveal who has an account. The back end is a modular monolith on PostgreSQL, where the change, the audit event and the email are saved in the same transaction, and the audit trail is already protected by Row Level Security. The OpenAPI contract is versioned and generates the TypeScript client types. There are more than 200 automated tests, plus end to end scenarios on desktop and mobile. The next stages bring organizations isolated with Row Level Security, invitations, teams, roles and plans."
+      },
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tulliorbr/nexora"
+        }
+      ],
+      "images": [
+        {
+          "file": "projects/nexora-cadastro.webp",
+          "alt": {
+            "pt": "Tela de criação de conta do Nexora, com nome, e-mail, senha e aceite dos termos",
+            "en": "Nexora sign up screen, with name, email, password and terms acceptance"
+          }
+        },
+        {
+          "file": "projects/nexora-api.webp",
+          "alt": {
+            "pt": "Documentação interativa da API do Nexora, com as rotas de autenticação",
+            "en": "Interactive documentation of the Nexora API, with the authentication routes"
+          }
+        }
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "vite",
+        "tailwind",
+        "tanstack-query",
+        "zod",
+        "c#",
+        "dotnet",
+        "ef-core",
+        "rest",
+        "postgresql",
+        "opentelemetry",
+        "docker",
+        "github-actions",
+        "vitest",
+        "playwright"
+      ]
+    },
+    {
+      "name": "Finora",
+      "year": 2026,
+      "summary": {
+        "pt": "Finanças pessoais e de pequenos negócios com a precisão de um livro contábil: contas, cartões, recorrências, importação de extratos e relatórios.",
+        "en": "Personal and small business finances with the precision of an accounting ledger: accounts, cards, recurring entries, statement imports and reports."
+      },
+      "description": {
+        "pt": "Projeto autoral de código aberto, em React 19 com Apollo Client e ASP.NET Core (.NET 10) com GraphQL. Cada movimentação gera partidas dobradas que sempre somam zero, e o próprio PostgreSQL recusa lançamentos desbalanceados ou alterados: correções viram estorno, nunca edição silenciosa. Tem contas a pagar e a receber, saldo projetado, importação de extratos em CSV com revisão de duplicadas, relatórios em regime de caixa ou competência e workspaces compartilhados com papéis. Dinheiro nunca passa por ponto flutuante, e chaves de idempotência evitam que um clique duplo duplique um lançamento. Importações e recorrências rodam em uma fila no próprio banco. Os testes incluem propriedades com FsCheck, PostgreSQL real com Testcontainers, acessibilidade com axe e carga com k6.",
+        "en": "A personal open source project, in React 19 with Apollo Client and ASP.NET Core (.NET 10) with GraphQL. Every transaction creates double entries that always add up to zero, and PostgreSQL itself rejects unbalanced or altered entries: corrections become reversals, never silent edits. It has accounts payable and receivable, projected balances, CSV statement imports with duplicate review, cash or accrual basis reports and shared workspaces with roles. Money never goes through floating point, and idempotency keys keep a double click from duplicating an entry. Imports and recurring entries run on a queue inside the database itself. Tests include property-based checks with FsCheck, a real PostgreSQL with Testcontainers, accessibility with axe and load testing with k6."
+      },
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tulliorbr/finora"
+        }
+      ],
+      "images": [
+        {
+          "file": "projects/finora-visao-geral.webp",
+          "alt": {
+            "pt": "Visão geral do Finora, com saldo, receitas, despesas, contas a pagar e gráfico dos últimos seis meses",
+            "en": "Finora overview, with balance, income, expenses, bills to pay and a chart of the last six months"
+          }
+        },
+        {
+          "file": "projects/finora-fluxo-de-caixa.webp",
+          "alt": {
+            "pt": "Relatório de fluxo de caixa do Finora, com entradas e saídas por mês e projeção",
+            "en": "Finora cash flow report, with monthly inflows and outflows and a projection"
+          }
+        }
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "vite",
+        "graphql",
+        "zod",
+        "c#",
+        "dotnet",
+        "ef-core",
+        "postgresql",
+        "opentelemetry",
+        "docker",
+        "github-actions",
+        "vitest",
+        "playwright"
+      ]
     }
   ]
 }
